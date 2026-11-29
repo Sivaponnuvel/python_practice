@@ -60,3 +60,43 @@ else:
     print("No Second Largest Unique Number Found")
 
 
+# Question 2 – Find the First Duplicate Character in a String
+# Interview Topics: Strings, Loops, Conditional Statements, Character Comparison.
+# Given a string, find the first character that appears more than once while traversing the string from left to right.
+# Requirements:
+# 1. Get a string from the user using input().
+# 2. Find the first duplicate character.
+# 3. Use loops and conditional statements.
+# 4. Do not use Counter() or dictionary frequency counting.
+# 5. Do not use set() for finding duplicates.
+# 6. If no duplicate character exists, display an appropriate message.
+# Expected Output 1:
+# Enter a string: programming
+# First Duplicate Character: r
+# Expected Output 2:
+# Enter a string: python
+# No Duplicate Character Found
+# Expected Output 3:
+# Enter a string: success
+# First Duplicate Character: c
+
+string = input("Enter a string: ")
+
+duplicate_char  = None
+
+for i in range(len(string)):
+    count  = 0
+
+    for j in range(len(string)):
+        if string[i] == string[j]:
+            count += 1
+
+    if count > 1:
+        duplicate_char = string[i]
+        break
+
+if duplicate_char is not None:
+    print(f"First Duplicate Character: {duplicate_char}")
+
+else:
+    print("No Duplicate Character Found")
