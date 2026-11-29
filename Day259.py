@@ -43,3 +43,40 @@ finally:
     print("Program Execution Completed")
 
 
+# Question 2 – Create a Custom Exception for Age Validation
+# Interview Topics: Custom Exceptions, raise, try, except, Classes, Conditional Statements.
+# Create a custom exception called InvalidAgeError to validate a person's age.
+# Requirements:
+# 1. Create a custom exception class named InvalidAgeError.
+# 2. Get the person's age using input().
+# 3. Convert the input into an integer.
+# 4. If the age is less than 18, raise InvalidAgeError.
+# 5. Handle InvalidAgeError using an except block.
+# 6. Handle ValueError if the user enters invalid input.
+# 7. If the age is 18 or above, display an eligibility message.
+# Expected Output 1:
+# Enter your age: 22
+# You are eligible
+# Expected Output 2:
+# Enter your age: 16
+# Error: Age must be 18 or above
+# Expected Output 3:
+# Enter your age: abc
+# Error: Please enter a valid age
+
+class InvalidAgeError(Exception):
+    pass
+
+try:
+    age = int(input("Enter your age: "))
+
+    if age < 18:
+        raise InvalidAgeError("Age must be 18 or above")
+
+except InvalidAgeError as e:
+    print(f"Error: {e}")
+except ValueError:
+    print("Error: Please enter a valid age")
+
+else:
+    print("You are eligible")
