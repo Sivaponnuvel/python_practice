@@ -266,6 +266,7 @@ I am consistently improving my problem-solving and programming skills by practic
 * Day257 – Completed ✅
 * Day258 – Completed ✅
 * Day259 – Completed ✅
+* Day260 – Completed ✅
 
 ---
 
