@@ -47,3 +47,63 @@ for key, value in freq.items():
     print(f"{key} : {value}")
 
 
+# Question 2 – Find the Student with the Highest Marks
+# Interview Topics: Dictionaries, Key-Value Pairs, Loops, Conditional Statements, Dictionary Traversal.
+# Given a dictionary containing student names and their marks, find the student who scored the highest marks.
+# Requirements:
+# 1. Get the number of students from the user.
+# 2. Get each student's name and marks using input().
+# 3. Store student names as dictionary keys and marks as values.
+# 4. Find the student with the highest marks using a loop.
+# 5. Do not use max() or sorted().
+# 6. If two or more students have the same highest marks, display all their names.
+# 7. Display the student name(s) and highest marks.
+# Expected Output 1:
+# Enter number of students: 4
+# Enter student name: Arun
+# Enter marks: 85
+# Enter student name: Bala
+# Enter marks: 92
+# Enter student name: Kumar
+# Enter marks: 78
+# Enter student name: Ravi
+# Enter marks: 88
+# Student Marks: {'Arun': 85, 'Bala': 92, 'Kumar': 78, 'Ravi': 88}
+# Highest Marks: 92
+# Student(s) with Highest Marks: Bala
+# Expected Output 2:
+# Enter number of students: 4
+# Enter student name: Arun
+# Enter marks: 90
+# Enter student name: Bala
+# Enter marks: 85
+# Enter student name: Kumar
+# Enter marks: 90
+# Enter student name: Ravi
+# Enter marks: 75
+# Highest Marks: 90
+# Student(s) with Highest Marks: Arun, Kumar
+
+students = {}
+
+n = int(input("Enter number of students: "))
+
+for i in range(n):
+    name = input("Enter student name: ")
+    marks = int(input("Enter marks: "))
+    students[name] = marks
+
+highest_mark = list(students.values())[0]
+
+for value in students.values():
+    if value > highest_mark:
+        highest_mark = value
+
+highest_students = []
+
+for key, value in students.items():
+    if value == highest_mark:
+        highest_students.append(key)
+
+print(f"Highest Marks: {highest_mark}")
+print("Student(s) with Highest Marks:",", ".join(highest_students))
