@@ -41,3 +41,43 @@ print("Student 2 Details:")
 obj2.display_details()
 
 
+# Question 2 – Inheritance
+# Interview Topics: Inheritance, Parent Class, Child Class, super(), Method Reusability, Method Overriding.
+# Task:
+# Create a parent class called Employee and a child class called Developer.
+# Requirements:
+# 1. Create a parent class named Employee.
+# 2. Create a constructor accepting name and salary.
+# 3. Store both values using self.
+# 4. Create a method named display_employee().
+# 5. Create a child class named Developer that inherits from Employee.
+# 6. Add an additional constructor parameter called programming_language.
+# 7. Use super() to call the parent constructor.
+# 8. Create a method named display_developer() to display all three details.
+# 9. Create a Developer object and display its details.
+# Expected Output:
+# Developer Details:
+# Name: Arun
+# Salary: 30000
+# Programming Language: Python
+
+class Employee:
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+    def display_employee(self):
+        print(f"Name: {self.name}")
+        print(f"Salary: {self.salary}")
+
+class Developer(Employee):
+    def __init__(self, name, salary, programming_language):
+        super().__init__(name, salary)
+        self.programming_language = programming_language
+    def display_developer(self):
+        super().display_employee()
+        print(f"Programming Language: {self.programming_language}")
+
+emp = Developer("Arun", 30000, "Python")
+
+emp.display_developer()
