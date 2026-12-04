@@ -43,3 +43,39 @@ else:
     print(f"{number} is Not a Prime Number")
 
 
+# Question 2 – Find the Factorial of Each Digit in a Number
+# Interview Topics: While Loop, For Loop, Functions, Modulus (%), Floor Division (//), Factorial Logic, Arithmetic Operators.
+# Task:
+# Given an integer, find the factorial of each individual digit and display the result.
+# Example:
+# Input: 234
+# - 2 factorial = 2 × 1 = 2
+# - 3 factorial = 3 × 2 × 1 = 6
+# - 4 factorial = 4 × 3 × 2 × 1 = 24
+# Expected Output:
+# Enter a number: 234
+# Factorial of 2 = 2
+# Factorial of 3 = 6
+# Factorial of 4 = 24
+# Requirements:
+# 1. Get an integer from the user using input().
+# 2. Extract each digit using a while loop.
+# 3. Use % and // to extract digits.
+# 4. Calculate each digit's factorial using a for loop.
+# 5. Don't convert the number into a string.
+# 6. Don't use math.factorial().
+# 7. Display the factorial of each digit separately.
+
+num = int(input("Enter a number: "))
+
+while num > 0:
+    digit = num % 10
+
+    fact = 1
+
+    for i in range(1, digit + 1):
+        fact *= i
+    
+    print(f"Factorial of {digit} = {fact}")
+    
+    num //= 10
