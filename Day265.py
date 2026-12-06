@@ -30,3 +30,39 @@ for i in range(1, number+1):
     print()
 
 
+# Question 2 – Pyramid Star Pattern
+# Interview Topics: Nested Loops, For Loop, Range, Spaces, Pattern Logic.
+# Task:
+# Print a centered pyramid star pattern.
+# Expected Output:
+#     *
+#    ***
+#   *****
+#  *******
+# *********
+# Requirements:
+# 1. Get the number of rows from the user using input().
+# 2. Use nested for loops.
+# 3. Print the required spaces before the stars.
+# 4. Print the correct number of stars in each row.
+# 5. Don't use string multiplication ("*" or " " repeated using *).
+# 6. Don't use any pattern-printing shortcuts.
+# Example:
+# Enter number of rows: 5
+#     *
+#    ***
+#   *****
+#  *******
+# *********
+
+num = int(input("Enter number of rows: "))
+
+for i in range(1, num + 1):
+
+    for j in range(num - i):
+        print(" ", end="")
+
+    for k in range(2 * i - 1):
+        print("*", end="")
+
+    print()
