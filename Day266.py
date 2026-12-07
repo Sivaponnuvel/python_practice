@@ -40,3 +40,38 @@ print(f"Deposit Amount: {obj.deposit(2000)}")
 print(f"Updated Balance: {obj.get_balance()}")
 
 
+# Question 2 – Polymorphism
+# Interview Topics: Polymorphism, Inheritance, Method Overriding, Parent Class, Child Class, Objects.
+# Task:
+# Create a parent class called Animal and two child classes called Dog and Cat.
+# Each animal should have its own implementation of the sound() method.
+# Requirements:
+# 1. Create a parent class named Animal.
+# 2. Create a method named sound() inside the parent class.
+# 3. Create a child class named Dog that inherits from Animal.
+# 4. Override the sound() method inside Dog to display Dog barks.
+# 5. Create another child class named Cat that inherits from Animal.
+# 6. Override the sound() method inside Cat to display Cat meows.
+# 7. Create objects for both classes.
+# 8. Call the same method sound() using both objects.
+# Expected Output:
+# Dog barks
+# Cat meows
+
+class Animal:
+    def sound(self):
+        pass
+
+class Dog(Animal):
+    def sound(self):
+        print("Dog barks")
+
+class Cat(Animal):
+    def sound(self):
+        print("Cat meows")
+
+obj1 = Dog()
+obj2 = Cat()
+
+obj1.sound()
+obj2.sound()
