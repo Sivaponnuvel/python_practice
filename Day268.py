@@ -24,3 +24,32 @@ for i in range(1, number + 1):
 print(f"Factorial of {number}: {fact}")
 
 
+# Question 2 – Factorial of Each Digit
+# Interview Topics: While Loop, Nested Loops, Modulus Operator (%), Floor Division (//), Arithmetic Operators.
+# Task:
+# Get a number from the user and calculate the factorial of each individual digit.
+# Requirements:
+# 1. Get the number using input().
+# 2. Extract each digit using % and //.
+# 3. Calculate the factorial of each digit using a loop.
+# 4. Print each digit and its factorial.
+# 5. Do not use math.factorial().
+# Example:
+# Enter a number: 234
+# Factorial of 2: 2
+# Factorial of 3: 6
+# Factorial of 4: 24
+
+num = int(input("Enter a number: "))
+
+while num > 0:
+    digit = num % 10
+
+    fact1 = 1
+    
+    for i in range(1, digit + 1):
+        fact1 *= i
+
+    print(f"Factorial of {digit}: {fact1}")
+
+    num //= 10
