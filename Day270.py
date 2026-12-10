@@ -39,3 +39,41 @@ finally:
     print("Calculator execution completed")
 
 
+# Question 2 – Custom Exception: Age Validation
+# Interview Topics: Custom Exception, Class, Inheritance, raise, try, except, else.
+# Task:
+# Create a Python program to validate a person's age using a custom exception.
+# Requirements:
+# 1. Create a custom exception class named InvalidAgeError.
+# 2. Inherit it from the Exception class.
+# 3. Get the user's age using input().
+# 4. If age is less than 18, raise InvalidAgeError.
+# 5. Handle InvalidAgeError using except.
+# 6. Handle invalid input using ValueError.
+# 7. Use else to print "Eligible for voting" when age is valid.
+# Example 1 – Valid Age:
+# Enter your age: 22
+# Eligible for voting
+# Example 2 – Invalid Age:
+# Enter your age: 15
+# Error: Age must be 18 or above
+# Example 3 – Invalid Input:
+# Enter your age: abc
+# Error: Please enter a valid number
+
+class InvalidAgeError(Exception):
+    pass
+
+try:
+    age = int(input("Enter your age: "))
+
+    if age < 18:
+        raise InvalidAgeError("Age must be 18 or above")
+
+except InvalidAgeError as e:
+    print(f"Error: {e}")
+except ValueError:
+    print("Error: Please enter a valid number")
+
+else:
+    print("Eligible for voting")
