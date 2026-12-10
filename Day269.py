@@ -25,3 +25,31 @@ for i in list1:
 print(f"Common numbers: {common}")
 
 
+# Question 2 – String and Integer Concatenation
+# Interview Topics: Strings, Integers, Type Conversion, str(), int(), Arithmetic Operators, String Concatenation.
+# Task:
+# Get a string and an integer from the user. Concatenate them and print the final result.
+# Requirements:
+# 1. Get a string using input().
+# 2. Get an integer using input() and convert it into an integer.
+# 3. Convert the integer into a string using str().
+# 4. Concatenate both values.
+# 5. Print the final concatenated string.
+# 6. Also print the sum of the integer with another integer entered by the user.
+# Example:
+# Enter a name: Python
+# Enter a number: 10
+# Concatenated Result: Python10
+# Enter another number: 20
+# Integer Sum: 30
+
+string = input("Enter a name: ")
+integer = int(input("Enter a number: "))
+integer = str(integer)
+
+print(f"Concatenated Result: {string + integer}")
+
+integer1 = int(input("Enter another number: "))
+integer = int(integer)
+
+print(f"Integer Sum: {integer + integer1}")
