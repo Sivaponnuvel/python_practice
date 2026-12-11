@@ -50,3 +50,31 @@ for i in highest_students:
     print(f"{i}: {highest_mark}")
 
 
+# Question 2 – Set: Common and Unique Elements
+# Interview Topics: Set, add(), intersection(), union(), difference(), Set Operations.
+# Task:
+# Get two lists of numbers from the user. Convert them into sets and find their common and unique elements.
+# Requirements:
+# 1. Get two lists using input().
+# 2. Convert both lists into sets.
+# 3. Find common elements using intersection.
+# 4. Find all unique elements from both sets using union.
+# 5. Find elements present only in the first set using difference.
+# 6. Print all three results.
+# Example:
+# Enter first list: 1 2 3 4 5
+# Enter second list: 3 4 5 6 7
+# Common Elements: {3, 4, 5}
+# All Unique Elements: {1, 2, 3, 4, 5, 6, 7}
+# Only First List Elements: {1, 2}
+
+list1 = set(map(int, input("Enter first list: ").split()))
+list2 = set(map(int, input("Enter second list: ").split()))
+
+common = list1.intersection(list2)
+unique = list1.union(list2)
+first_list = list1.difference(list2)
+
+print(f"Common Elements: {common}")
+print(f"All Unique Elements: {unique}")
+print(f"Only First List Elements: {first_list}")
