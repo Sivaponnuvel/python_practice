@@ -32,3 +32,38 @@ else:
     print(f"{number} is Not a Prime Number")
 
 
+# Question 2 – Calculate Employee Salary Using Functions
+# Interview Topics: Functions, Default Arguments, Keyword Arguments, Parameters, Return Statement, Arithmetic Operators.
+# Task:
+# Create a function named calculate_salary() to calculate an employee's final salary based on basic salary, bonus and deduction.
+# Formula:
+# Final Salary = Basic Salary + Bonus - Deduction
+# Requirements:
+# 1. Get employee name and basic salary using input().
+# 2. Create a function named calculate_salary().
+# 3. Set bonus = 2000 as a default argument.
+# 4. Set deduction = 500 as a default argument.
+# 5. Calculate and return the final salary.
+# 6. Call the function using keyword arguments.
+# 7. Print employee name and final salary.
+# Example:
+# Enter employee name: Arun
+# Enter basic salary: 25000
+# Employee Name: Arun
+# Basic Salary: 25000
+# Bonus: 2000
+# Deduction: 500
+# Final Salary: 26500
+
+def calculate_salary(salary, bonus = 2000, deduction = 500):
+    final_salary = salary + bonus - deduction
+    return final_salary
+
+name = input("Enter employee name: ")
+salary = int(input("Enter basic salary: "))
+
+print(f"Employee Name: {name}")
+print(f"Basic Salary: {salary}")
+print(f"Bonus: 2000")
+print(f"Deduction: 500")
+print(f"Final Salary: {calculate_salary(salary)}")
