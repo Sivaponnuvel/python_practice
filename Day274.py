@@ -31,3 +31,31 @@ print(f"Sum of Even Numbers: {sum_even}")
 print(f"Sum of Odd Numbers: {sum_odd}")
 
 
+# Question 2 – Reverse a Number and Find the Sum of Its Digits Using While Loop
+# Interview Topics: While Loop, Modulo Operator, Floor Division, Variables, Conditional Statements.
+# Task:
+# Write a Python program to reverse a given number and calculate the sum of its digits using a while loop.
+# Requirements:
+# 1. Get a number from the user using input().
+# 2. Use a while loop to extract each digit.
+# 3. Reverse the number.
+# 4. Calculate the sum of all digits.
+# 5. Print the reversed number and digit sum.
+# Example Output:
+# Enter a number: 1234
+# Reversed Number: 4321
+# Sum of Digits: 10
+
+number = int(input("Enter a number: "))
+
+rev = 0
+sum_digits = 0
+
+while number > 0:
+    digit = number % 10
+    rev = rev * 10 + digit
+    sum_digits += digit
+    number //= 10
+
+print(f"Reversed Number: {rev}")
+print(f"Sum of Digits: {sum_digits}")
