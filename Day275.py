@@ -33,3 +33,38 @@ else:
     print("Second largest unique number does not exist")
 
 
+# Question 2 – Find the First Non-Repeating Character in a String
+# Interview Topics: Strings, For Loop, Conditional Statements, String Methods, Frequency Counting.
+# Task:
+# Write a Python program to find the first character that appears only once in a given string.
+# Requirements:
+# 1. Get a string from the user using input().
+# 2. Use a loop to identify character frequency.
+# 3. Find the first character whose frequency is exactly one.
+# 4. Print that character.
+# 5. If every character repeats, print an appropriate message.
+# 6. Maintain the original character order.
+# Example 1:
+# Enter a string: programming
+# First Non-Repeating Character: p
+# Example 2:
+# Enter a string: aabbcc
+# No Non-Repeating Character Found
+
+string = input("Enter a string: ")
+
+freq = {}
+
+for i in string:
+    if i not in freq:
+        freq[i] = 1
+    else:
+        freq[i] += 1
+
+for i in string:
+    if freq[i] == 1:
+        print(f"First Non-Repeating Character: {i}")
+        break
+
+else:
+    print("No Non-Repeating Character Found")
