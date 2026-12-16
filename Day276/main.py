@@ -36,3 +36,38 @@ with open(filename, "r") as file:
     print(read)
 
 
+# Question 2 – Append and Count Lines in a File
+# Interview Topics: File Handling, Append Mode (a), readlines(), len(), File Operations.
+# Task:
+# Write a Python program to append new content to an existing file and count the total number of lines.
+# Requirements:
+# 1. Get a sentence from the user using input().
+# 2. Open a file named notes.txt in append mode (a).
+# 3. Append the sentence to the file with a new line.
+# 4. Open the file in read mode (r).
+# 5. Read all lines using readlines().
+# 6. Count and print the total number of lines.
+# Example Output:
+# Enter a sentence: Python is easy to learn
+# Sentence Added Successfully!
+# Total Number of Lines: 3
+# Assume notes.txt already contains two lines before running the program.
+
+filename1 = "D:/Backend/Python/Own try/python_practice/Day276/notes.txt"
+
+sentence = input("Enter sentence: ")
+
+with open(filename1, "a") as file:
+    file.write(f"{sentence}\n")
+    print("Sentence Added Successfully!")
+
+count = 0
+
+with open(filename1, "r") as file:
+    read = file.readlines()
+    
+    count = 0
+    for i in read:
+        count += 1
+    
+    print(f"Total Number of Lines: {count}")
