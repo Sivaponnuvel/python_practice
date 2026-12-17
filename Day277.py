@@ -34,3 +34,41 @@ for i in range(len(numbers) - n + 1):
 print(f"Maximum Sum of {n} Consecutive Elements: {max_sum}")
 
 
+# Question 2 – Maximum Consecutive Character Count
+# Interview Topics: Strings, For Loop, Conditional Statements, String Indexing, Variables.
+# Task:
+# Given a string, find the maximum number of times the same character appears consecutively.
+# Requirements:
+# 1. Get a string from the user using input().
+# 2. Use a loop to compare consecutive characters.
+# 3. Count consecutive occurrences of each character.
+# 4. Find the maximum consecutive count.
+# 5. Print the character and its maximum consecutive count.
+# 6. If multiple characters have the same maximum count, print the first character group.
+# Example 1:
+# Enter a string: aaabbccccdd
+# Character: c
+# Maximum Consecutive Count: 4
+# Example 2:
+# Enter a string: aabbbcc
+# Character: b
+# Maximum Consecutive Count: 3
+
+string = input("Enter a string: ")
+
+max_count = 0
+current_count = 1
+char = string[0]
+
+for i in range(1, len(string)):
+    if string[i] == string[i - 1]:
+        current_count += 1
+    else:
+        current_count = 1
+
+    if current_count > max_count:
+        max_count = current_count
+        char = string[i]
+
+print(f"Character: {char}")
+print(f"Maximum Consecutive Count: {max_count}")
