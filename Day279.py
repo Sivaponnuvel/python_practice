@@ -29,3 +29,36 @@ def greet():
 greet()
 
 
+# Question 2 – Execution Time Message Decorator
+# Interview Topics: Decorators, Nested Functions, Function Arguments, *args, **kwargs, return.
+# Task:
+# Create a decorator that displays a message before executing a function and then returns the function's result.
+# Requirements:
+# 1. Create a decorator named check_function().
+# 2. Create a nested function inside the decorator.
+# 3. Use *args and **kwargs to support function arguments.
+# 4. Print "Executing function..." before calling the original function.
+# 5. Return the original function's result.
+# 6. Apply the decorator to a function named add().
+# 7. The add() function should accept two numbers and return their sum.
+# 8. Get both numbers from the user using input().
+# Expected Output:
+# Enter first number: 10
+# Enter second number: 20
+# Executing function...
+# Addition Result: 30
+
+def check_function(func):
+    def wrapper(*args, **kwargs):
+        print("Executing function...")
+        return func(*args, **kwargs)
+    return wrapper
+
+@check_function
+def add(a, b):
+    return a + b
+
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+print(f"Addition Result: {add(num1, num2)}")
