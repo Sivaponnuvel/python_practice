@@ -21,3 +21,39 @@ for index, value in enumerate(numbers):
         print(f"Index: {index}, Value: {value}")
 
 
+# Question 2 – Combine Two Lists Using zip()
+# Interview Topics: Lists, zip(), For Loop, Tuple Unpacking, Dictionary.
+# Task:
+# Given two lists, one containing student names and another containing their marks, combine them into a dictionary using zip().
+# Requirements:
+# 1. Get the number of students using input().
+# 2. Get student names and marks from the user.
+# 3. Store names and marks in separate lists.
+# 4. Use zip() to combine both lists.
+# 5. Convert the result into a dictionary using dict().
+# 6. Print the student names and their marks.
+# Example Output:
+# Enter number of students: 3
+# Enter student name: Arun
+# Enter marks: 85
+# Enter student name: Bala
+# Enter marks: 90
+# Enter student name: Kavin
+# Enter marks: 78
+# Student Marks:
+# {'Arun': 85, 'Bala': 90, 'Kavin': 78}
+
+number = int(input("Enter number of students: "))
+
+names = []
+ages = []
+
+for i in range(number):
+    name = input("Enter student name: ")
+    age = int(input("Enter marks: "))
+    names.append(name)
+    ages.append(age)
+
+result = dict(zip(names, ages))
+
+print(result)
