@@ -41,3 +41,33 @@ print(f"Topper: {highest_stu}")
 print(f"Highest Marks: {highest_mark}")
 
 
+# Question 2 – Count Character Frequency Using Dictionary
+# Interview Topics: Dictionary, Strings, For Loop, Conditional Statements, Dictionary Methods.
+# Task:
+# Given a string, count how many times each character appears using a dictionary.
+# Requirements:
+# 1. Get a string from the user using input().
+# 2. Create an empty dictionary.
+# 3. Use a for loop to access each character.
+# 4. If the character already exists, increase its count by 1.
+# 5. Otherwise, add the character with a count of 1.
+# 6. Print the final character frequency.
+# 7. Ignore spaces.
+# Example Output:
+# Enter a string: hello world
+# Character Frequency:
+# {'h': 1, 'e': 1, 'l': 3, 'o': 2, 'w': 1, 'r': 1, 'd': 1}
+
+user = input("Enter a string: ")
+user = user.replace(" ", "")
+
+freq = {}
+
+for i in user:
+    if i in freq:
+        freq[i] += 1
+    else:
+        freq[i] = 1
+
+print("Character Frequency:")
+print(freq)
